@@ -1,0 +1,12 @@
+{
+    "logistic_regression": {
+        "C": 10,
+        "max_iter": 1000,
+        "solver": "lbfgs"
+    },
+    "random_forest": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "n_estimators": 200
+    }
+}
